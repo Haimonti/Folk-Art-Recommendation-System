@@ -1,0 +1,511 @@
+item_id,prequel_item_id,prequel_title,relationship_type,evidence,source,confidence
+15746101,11193959,Forbidden,Prequel,World of the Nightwalkers #1; Forever is #3,BOTH,high
+15746101,17737027,Forsaken,Prequel,World of the Nightwalkers #2 precedes #3 Forever,MEMORY,medium
+15746101,EXTERNAL,"Nightwalkers series (Jacob, Gideon, Elijah, Damien, Noah, Adam, Hunting Julian) / Jacquelyn Frank",Prequel,Forbidden is described as a spin-off of the earlier Nightwalkers series,BOTH,medium
+6970707,5037673,The Adamantine Palace,Prequel,"Memory of Flames #1 precedes #2 (Jehal, White Dragon)",BOTH,high
+8138071,3475268,"White Witch, Black Curse",Prequel,Hollows #7 precedes #9,MEMORY,high
+8138071,EXTERNAL,"The Hollows #1-6 (Dead Witch Walking; The Good, the Bad, and the Undead; Every Which Way But Dead; A Fistful of Charms; For a Few Demons More; The Outlaw Demon Wails) / Kim Harrison",Prequel,Earlier Hollows books,MEMORY,high
+8138071,EXTERNAL,Black Magic Sanction / Kim Harrison,Prequel,Hollows #8,MEMORY,high
+12767749,none,none,none,Appears to open the Horsemen series,MEMORY,low
+60149,30036,Elric of Melniboné,Prequel,Elric saga internal chronology precedes The Vanishing Tower,MEMORY,high
+60149,594574,The Fortress of the Pearl,Prequel,Elric saga internal chronology precedes The Vanishing Tower,MEMORY,medium
+60149,60154,The Sailor on the Seas of Fate,Prequel,Elric saga internal chronology precedes The Vanishing Tower,MEMORY,high
+60149,EXTERNAL,The Weird of the White Wolf / Michael Moorcock,Prequel,Elric book preceding The Vanishing Tower,MEMORY,high
+12530013,none,none,none,No known earlier book,MEMORY,low
+22664613,21950654,Intoxicated by the King Cobra,Prequel,Venom series order,MEMORY,medium
+22664613,22664605,The Sting of the Death Stalker Scorpion,Prequel,Venom series order,MEMORY,medium
+7545358,4597241,Fly Me to the Moon,Prequel,Earlier Kimo & Lopaka story,MEMORY,medium
+7545358,4597296,Rent Boy,Prequel,Earlier Kimo & Lopaka story,MEMORY,medium
+7545358,6598990,The Cannibal King's Husband,Prequel,"Paden is rescued by Kimo and Lopaka, who search for him in The Cannibal King's Husband",BOTH,high
+21956194,none,none,none,First book (Jay and Mandi),BOTH,medium
+13496674,12767749,War,Prequel,Horsemen series: War precedes Famine,MEMORY,medium
+30295312,EXTERNAL,"The Mortal Instruments 1-3 (City of Bones, City of Ashes, City of Glass) / Cassandra Clare",Prequel,Set after the Mortal War (City of Glass),BOTH,high
+30295312,EXTERNAL,"The Infernal Devices (Clockwork Angel, Clockwork Prince, Clockwork Princess) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier in story order",MEMORY,high
+30295312,EXTERNAL,"The Last Hours (Chain of Gold, Chain of Iron, Chain of Thorns) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier (1903) in story order",MEMORY,medium
+30295312,EXTERNAL,The Bane Chronicles / Cassandra Clare et al.,Prequel,Magnus Bane stories mostly set earlier,MEMORY,medium
+393145,393146,The Naming,Prequel,Books of Pellinor order,MEMORY,high
+393145,EXTERNAL,The Bone Queen / Alison Croggon,Prequel,Pellinor prequel set long before The Naming,MEMORY,medium
+1264696,428108,Private Demon,Prequel,Darkyn series order,MEMORY,high
+1264696,EXTERNAL,If Angels Burn; Dark Need; Night Lost / Lynn Viehl,Prequel,"Darkyn #1, #3, #4",MEMORY,high
+28188348,11992012,The Prophecy of Shadows,Prequel,Elementals #1,MEMORY,high
+28188348,28176867,The Head of Medusa,Prequel,Portal to Kerberos follows Medusa's head being taken to Kerberos,BOTH,high
+28188348,EXTERNAL,Other earlier Elementals volume(s) (titles not recalled with certainty) / Michelle Madow,Prequel,At least book 2 precedes,BOTH,low
+17154753,17232332,Dark Light,Prequel,Book Two of the Dark Light Series,BOTH,high
+17155798,12399654,In the Window Room,Prequel,Prince of Earth is book two of the Histories of Earth,BOTH,medium
+81026,none,none,none,Standalone novel,MEMORY,medium
+12906224,10788306,Legacy Found,Prequel,Legacy Book 3 precedes Book 4,TEXT,high
+12906224,EXTERNAL,"Legacy, Books 1-2 (titles not recalled with certainty) / N.J. Walters",Prequel,Quinn's Quest is Legacy Book 4,TEXT,medium
+16054068,none,none,none,"First part of Her Billionaire, Her Wolf",BOTH,high
+16120595,12570845,Blood Warrior,Prequel,Alexa Montgomery Saga order,BOTH,high
+16120595,13162861,Half Black Soul,Prequel,Alexa Montgomery Saga order,BOTH,high
+16120595,13500089,The Rise,Prequel,Alexa Montgomery Saga order,BOTH,high
+2689742,none,none,none,MacInnes Werewolves #1,MEMORY,high
+18308848,17155798,A Prince of Earth,Prequel,Continues Timothy and the light travelers,BOTH,high
+18308848,12399654,In the Window Room,Prequel,Histories of Earth #1,MEMORY,medium
+12272735,6257500,Three Days to Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+12272735,7114946,As Lie the Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+12039404,none,none,none,Madly #1,MEMORY,high
+8305308,EXTERNAL,Marked by Passion / Kate Perry,Prequel,Guardians of Destiny #1,MEMORY,medium
+8305308,6453535,Chosen by Desire,Prequel,Guardians of Destiny #2 precedes #3,MEMORY,medium
+9409361,none,none,none,No known earlier connected book,MEMORY,low
+3231300,EXTERNAL,Secret Vampire; Daughters of Darkness / L.J. Smith,Prequel,Night World #1-2 (Spellbinder/Enchantress is #3),MEMORY,high
+18592672,none,none,none,No confirmed earlier book,MEMORY,low
+590325,590327,The Shamer's Daughter,Prequel,Shamer Chronicles order,BOTH,high
+590325,590323,The Shamer's Signet,Prequel,Shamer Chronicles order,BOTH,high
+590325,590324,The Serpent Gift,Prequel,Shamer Chronicles order,BOTH,high
+10552245,147843,Green Rider,Prequel,Green Rider series order,BOTH,high
+10552245,147844,First Rider's Call,Prequel,Green Rider series order,BOTH,high
+10552245,EXTERNAL,The High King's Tomb / Kristen Britain,Prequel,Green Rider #3,MEMORY,high
+18753656,none,none,none,Standalone (first contact novel),MEMORY,medium
+23497890,9917879,The Unwanteds,Prequel,Unwanteds series order,BOTH,high
+23497890,13406329,Island of Silence,Prequel,Unwanteds series order,BOTH,high
+23497890,23497854,Island of Graves,Prequel,Unwanteds series order,BOTH,high
+23497890,EXTERNAL,Island of Fire; Island of Legends; Island of Shipwrecks / Lisa McMann,Prequel,Unwanteds #3-5,MEMORY,high
+13500089,12570845,Blood Warrior,Prequel,Alexa Montgomery Saga order,BOTH,high
+13500089,13162861,Half Black Soul,Prequel,Alexa Montgomery Saga order,BOTH,high
+10381472,EXTERNAL,In the Blood / Adrian Phoenix,Prequel,Maker's Song #2,MEMORY,high
+10381472,6149237,A Rush of Wings,Prequel,Maker's Song #1,MEMORY,high
+10381472,6383537,Beneath the Skin,Prequel,Maker's Song #3 Beneath the Skin precedes,MEMORY,high
+12665819,none,none,none,Standalone,MEMORY,medium
+18334142,17830365,Aidan,Prequel,Same shifter series; earlier book,MEMORY,medium
+19090384,none,none,none,Innkeeper Chronicles #1,MEMORY,high
+18392983,18173687,My Wolf King,Prequel,My Wolf Protector is Book Two; My Wolf King is Book One,BOTH,medium
+13206900,11235712,Cinder,Prequel,Lunar Chronicles #1,BOTH,high
+13206900,13206828,Cress,Prequel,Lunar Chronicles #3 precedes #4,MEMORY,high
+13206900,EXTERNAL,Scarlet / Marissa Meyer,Prequel,Lunar Chronicles #2,BOTH,high
+13206900,EXTERNAL,Fairest / Marissa Meyer,Prequel,"Levana backstory, earlier in story order",MEMORY,medium
+12509744,none,none,none,No confirmed earlier book,MEMORY,low
+16054086,16054068,"Her Billionaire, Her Wolf: His Every Desire",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+2820533,none,none,none,Touch series #1,MEMORY,high
+16074851,16074843,Of Giants and Ice,Prequel,Ever After School order,BOTH,high
+15871810,17302136,Jaunten,Prequel,Advent Mage Cycle order,MEMORY,high
+15871810,13302295,Magus,Prequel,Advent Mage Cycle order,MEMORY,high
+11992012,none,none,none,Elementals #1,BOTH,high
+25544881,9542292,Trusted Bond,Prequel,The Change #2 precedes #5,MEMORY,high
+25544881,EXTERNAL,Change of Heart; Honored Vow; Crucible of Fate / Mary Calmes,Prequel,"The Change #1, #3, #4",MEMORY,high
+11193959,EXTERNAL,"Nightwalkers series (Jacob, Gideon, Elijah, Damien, Noah, Adam, Hunting Julian) / Jacquelyn Frank",Prequel,Forbidden is described as a spin-off of the earlier Nightwalkers series,BOTH,medium
+16008403,none,none,none,Earliest Guardian Witch story,MEMORY,low
+12701670,8857125,Loose Ends,Prequel,Mary O'Reilly #1,MEMORY,high
+12701670,EXTERNAL,Good Tidings; Never Forgotten; Final Call / Terri Reid,Prequel,Mary O'Reilly #2-4,MEMORY,medium
+15840662,none,none,none,Gypsy King #1,MEMORY,high
+25779100,EXTERNAL,"Wings of Fire #1-7 (The Dragonet Prophecy, The Lost Heir, The Hidden Kingdom, The Dark Secret, The Brightest Night, Moon Rising, Winter Turning) / Tui T. Sutherland",Prequel,Earlier Wings of Fire books,MEMORY,high
+25779100,EXTERNAL,Darkstalker (Wings of Fire Legends) / Tui T. Sutherland,Prequel,Set centuries earlier in story order,MEMORY,medium
+13609335,12039404,Madly & Wolfhardt,Prequel,Madly & the Jackal returns Wolfhardt to prison,BOTH,high
+18751327,22530057,Fire Storm,Prequel,"Wild Fire (after bonding) follows Fire Storm (Ari moved in with Andreas, O-Seven conflict)",BOTH,medium
+18751327,16283418,Fire Within,Prequel,Guardian Witch #1,BOTH,high
+18751327,16008403,Awakening the Fire,Prequel,Guardian Witch prequel,MEMORY,medium
+1781876,3231300,Enchantress,Prequel,Night World #3,MEMORY,high
+1781876,293973,Dark Angel,Prequel,Night World #4,MEMORY,high
+1781876,EXTERNAL,Secret Vampire; Daughters of Darkness / L.J. Smith,Prequel,Night World #1-2,MEMORY,high
+1781876,EXTERNAL,The Chosen; Soulmate; Huntress / L.J. Smith,Prequel,Night World #5-7,MEMORY,high
+1781876,293975,Black Dawn,Prequel,Night World #8 Black Dawn precedes #9 Witchlight,MEMORY,high
+28531572,12767749,War,Prequel,Peace: Lam has helped the Four Horsemen find love - follows their books,BOTH,high
+28531572,13496674,Famine,Prequel,Peace follows the Horsemen books,BOTH,high
+28531572,EXTERNAL,Remaining Horsemen books (Pestilence/Death) / T.A. Chase,Prequel,Peace refers to all Four Horsemen finding love; titles not verified,BOTH,low
+7823600,none,none,none,Personal Demons #1,MEMORY,high
+8467920,none,none,none,No known earlier connected book,MEMORY,low
+15800514,7326784,"Black Bird, Vol. 05",Prequel,Earlier volume number,TEXT,high
+15800514,9047566,"Black Bird, Vol. 07",Prequel,Earlier volume number,TEXT,high
+15800514,9047567,"Black Bird, Vol. 08",Prequel,Earlier volume number,TEXT,high
+15800514,EXTERNAL,"Black Bird, Vol. 1-4, 6, 9-14 / Kanoko Sakurakouji",Prequel,Earlier volumes,MEMORY,high
+2722413,none,none,none,Evernight #1,MEMORY,high
+13555998,EXTERNAL,An Admirer / Megan Derr,Prequel,Text says it is set in the same world as An Admirer,TEXT,medium
+22530057,16283418,Fire Within,Prequel,Fire Storm follows Ari reuniting with Andreas,BOTH,high
+22530057,16008403,Awakening the Fire,Prequel,Guardian Witch prequel,MEMORY,medium
+11737311,none,none,none,Standalone,MEMORY,medium
+14288739,none,none,none,Execution Underground #1,MEMORY,medium
+4597241,EXTERNAL,Earlier Kimo & Lopaka story where they meet (title not recalled) / A.J. Llewellyn,Prequel,Text shows they are already married; first title uncertain,BOTH,low
+591773,2132254,The Maker of Universes,Prequel,World of Tiers #1,MEMORY,high
+591773,591766,The Gates of Creation,Prequel,World of Tiers #2,MEMORY,high
+591773,EXTERNAL,A Private Cosmos; Behind the Walls of Terra / Philip Jose Farmer,Prequel,World of Tiers #3-4,MEMORY,high
+591773,591780,The Lavalite World,Prequel,World of Tiers #5 precedes #6,MEMORY,high
+7850577,none,none,none,Standalone,MEMORY,medium
+13242304,11276935,Thief's Covenant,Prequel,Widdershins #1 (Archbishop murder),BOTH,high
+393146,EXTERNAL,The Bone Queen / Alison Croggon,Prequel,Pellinor prequel set long before The Naming,MEMORY,medium
+8857125,none,none,none,Mary O'Reilly #1,BOTH,high
+2433779,428108,Private Demon,Prequel,Darkyn series order,MEMORY,high
+2433779,1264696,Evermore,Prequel,Darkyn series order,MEMORY,high
+2433779,EXTERNAL,If Angels Burn; Dark Need; Night Lost / Lynn Viehl,Prequel,"Darkyn #1, #3, #4",MEMORY,high
+8085774,none,none,none,Appears to be an early Delta Wolves book,MEMORY,low
+8230578,EXTERNAL,In the Blood / Adrian Phoenix,Prequel,Maker's Song #2,MEMORY,high
+8230578,6149237,A Rush of Wings,Prequel,Maker's Song #1,MEMORY,high
+8230578,6383537,Beneath the Skin,Prequel,Maker's Song #3 Beneath the Skin precedes,MEMORY,high
+6619499,2722413,Evernight,Prequel,Evernight #1,BOTH,high
+6619499,EXTERNAL,Stargazer; Hourglass / Claudia Gray,Prequel,Evernight #2-3,MEMORY,high
+8153846,none,none,none,Order relative to Chameleon Wolf uncertain,MEMORY,low
+16097723,none,none,none,Oxford Blood #1,BOTH,high
+7163881,7163877,White Tiger,Prequel,Blue Dragon concludes the trilogy after White Tiger and Red Phoenix,BOTH,high
+7163881,2080863,Red Phoenix,Prequel,Dark Heavens #2,BOTH,high
+6149237,none,none,none,Maker's Song #1,MEMORY,high
+162898,none,none,none,Standalone classic,MEMORY,medium
+12618154,8204809,Kissing Steel,Prequel,Cyborg Seduction #2,MEMORY,high
+12618154,8540220,Melting Iron,Prequel,Cyborg Seduction #3,BOTH,high
+12618154,EXTERNAL,Burning Up Flint; Touching Ice; Steeling Coal / Laurann Dohner,Prequel,"Cyborg Seduction #1, #4, #5",MEMORY,high
+12618154,10893175,Redeeming Zorus,Prequel,Cyborg Seduction #6 precedes Book 7,BOTH,high
+17452186,17370750,Elementris,Prequel,Ava became the True Elementris,BOTH,high
+21901021,13522957,Feral Sins,Prequel,Phoenix Pack #1,MEMORY,high
+21901021,18476113,Carnal Secrets,Prequel,Phoenix Pack #3,MEMORY,high
+21901021,EXTERNAL,Wicked Cravings; Shadow of the Moon / Suzanne Wright,Prequel,Phoenix Pack #2 and #4,MEMORY,medium
+33198183,25779100,Escaping Peril,Prequel,Wings of Fire #8-10 order,BOTH,high
+33198183,29550388,Talons of Power,Prequel,Wings of Fire #8-10 order,BOTH,high
+33198183,EXTERNAL,"Wings of Fire #1-7 (The Dragonet Prophecy, The Lost Heir, The Hidden Kingdom, The Dark Secret, The Brightest Night, Moon Rising, Winter Turning) / Tui T. Sutherland",Prequel,Earlier Wings of Fire books,MEMORY,high
+33198183,EXTERNAL,Darkstalker (Wings of Fire Legends) / Tui T. Sutherland,Prequel,Set centuries earlier in story order,MEMORY,medium
+23403608,21963509,Silver Wolf Clan,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+23403608,23403887,Black Wolf's Revenge,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+33571217,none,none,none,Standalone,MEMORY,medium
+32075448,21421609,Assassin's Heart,Prequel,Allegra is niece of Lea Saldana from Assassin's Heart,BOTH,high
+23413903,14288739,Twilight Hunter,Prequel,Execution Underground order,MEMORY,medium
+23413903,18135043,Immortal Hunter,Prequel,Execution Underground order,MEMORY,medium
+17724704,EXTERNAL,Earlier Claire/Hunter book in the series (title not recalled) / M.L. Stephens,Prequel,Text implies continuing story,TEXT,low
+11235712,EXTERNAL,Fairest / Marissa Meyer,Prequel,Levana backstory set before Cinder in story order,MEMORY,medium
+2132254,none,none,none,World of Tiers #1,MEMORY,high
+10893175,8204809,Kissing Steel,Prequel,Cyborg Seduction #2,MEMORY,high
+10893175,8540220,Melting Iron,Prequel,Cyborg Seduction #3,BOTH,high
+10893175,EXTERNAL,Burning Up Flint; Touching Ice; Steeling Coal / Laurann Dohner,Prequel,"Cyborg Seduction #1, #4, #5",MEMORY,high
+34605974,EXTERNAL,The Mortal Instruments 1-6 (City of Bones ... City of Heavenly Fire) / Cassandra Clare,Prequel,Earlier Shadowhunter books in story order,MEMORY,high
+34605974,EXTERNAL,"The Infernal Devices (Clockwork Angel, Clockwork Prince, Clockwork Princess) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier in story order",MEMORY,high
+34605974,EXTERNAL,"The Last Hours (Chain of Gold, Chain of Iron, Chain of Thorns) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier (1903) in story order",MEMORY,medium
+34605974,EXTERNAL,The Bane Chronicles / Cassandra Clare et al.,Prequel,Magnus Bane stories mostly set earlier,MEMORY,medium
+34605974,30295312,The Red Scrolls of Magic,Prequel,Eldest Curses #1 precedes #2,MEMORY,high
+21421609,none,none,none,Assassin's Heart #1,MEMORY,high
+10391859,none,none,none,Thresl Chronicles #1,MEMORY,medium
+26182765,17834401,Moonlight,Prequel,Moon series #1,MEMORY,medium
+9626382,none,none,none,Standalone,MEMORY,medium
+9862857,none,none,none,Mist trilogy #1,TEXT,high
+18660656,none,none,none,The Great Way #1,MEMORY,medium
+11276935,none,none,none,Widdershins #1,MEMORY,high
+18173687,none,none,none,Wolf Town Guardians #1,MEMORY,medium
+590327,none,none,none,Shamer Chronicles #1,MEMORY,high
+13515176,none,none,none,Lee Capren #1,BOTH,medium
+7326784,EXTERNAL,"Black Bird, Vol. 1-4 / Kanoko Sakurakouji",Prequel,Earlier volumes,MEMORY,high
+18363363,10391859,Soldier Mine,Prequel,Thresl Chronicles earlier book,MEMORY,medium
+18363363,17450349,Prince Claimed,Prequel,Thresl Chronicles earlier book,MEMORY,medium
+13241659,3475268,"White Witch, Black Curse",Prequel,Hollows #7,MEMORY,high
+13241659,8138071,Pale Demon,Prequel,Hollows #9,MEMORY,high
+13241659,EXTERNAL,"The Hollows #1-6 (Dead Witch Walking; The Good, the Bad, and the Undead; Every Which Way But Dead; A Fistful of Charms; For a Few Demons More; The Outlaw Demon Wails) / Kim Harrison",Prequel,Earlier Hollows books,MEMORY,high
+13241659,EXTERNAL,Black Magic Sanction; A Perfect Blood / Kim Harrison,Prequel,Hollows #8 and #10,MEMORY,high
+104101,EXTERNAL,Sailing to Sarantium; Lord of Emperors (The Sarantine Mosaic) / Guy Gavriel Kay,Prequel,"Same world, set centuries earlier",MEMORY,medium
+104101,EXTERNAL,The Last Light of the Sun / Guy Gavriel Kay,Prequel,"Same world, possibly earlier era; order uncertain",MEMORY,low
+981870,EXTERNAL,Trollslayer / William King,Prequel,Gotrek & Felix #1,MEMORY,high
+385488,none,none,none,Dhulyn and Parno #1,MEMORY,high
+3474898,428108,Private Demon,Prequel,Darkyn series order,MEMORY,high
+3474898,1264696,Evermore,Prequel,Darkyn series order,MEMORY,high
+3474898,2433779,Twilight Fall,Prequel,Darkyn series order,MEMORY,high
+3474898,EXTERNAL,If Angels Burn; Dark Need; Night Lost / Lynn Viehl,Prequel,"Darkyn #1, #3, #4",MEMORY,high
+24750268,21950654,Intoxicated by the King Cobra,Prequel,Venom series order,MEMORY,medium
+24750268,22664605,The Sting of the Death Stalker Scorpion,Prequel,Venom series order,MEMORY,medium
+24750268,22664613,Pursued by the Wandering Spider,Prequel,Venom series order,MEMORY,medium
+12399654,none,none,none,Appears to be the first Histories of Earth book,MEMORY,low
+6591451,none,none,none,Standalone debut,MEMORY,medium
+13162861,12570845,Blood Warrior,Prequel,Alexa Montgomery Saga order,BOTH,high
+29550388,25779100,Escaping Peril,Prequel,Wings of Fire #8-10 order,BOTH,high
+29550388,EXTERNAL,"Wings of Fire #1-7 (The Dragonet Prophecy, The Lost Heir, The Hidden Kingdom, The Dark Secret, The Brightest Night, Moon Rising, Winter Turning) / Tui T. Sutherland",Prequel,Earlier Wings of Fire books,MEMORY,high
+29550388,EXTERNAL,Darkstalker (Wings of Fire Legends) / Tui T. Sutherland,Prequel,Set centuries earlier in story order,MEMORY,medium
+6223474,2820533,Deadly Little Secret,Prequel,Touch series order (Camelia/Ben),BOTH,high
+28756485,19090384,Clean Sweep,Prequel,"Innkeeper Chronicles #1 (Gertrude Hunt, Caldenia)",BOTH,high
+28756485,EXTERNAL,Sweep in Peace / Ilona Andrews,Prequel,Innkeeper Chronicles #2,MEMORY,high
+17126873,9862857,Behind the Mist,Prequel,Behind the Mist is the first book of the Mist Trilogy,TEXT,high
+6598990,4597241,Fly Me to the Moon,Prequel,Earlier Kimo & Lopaka story,MEMORY,medium
+6598990,4597296,Rent Boy,Prequel,Earlier Kimo & Lopaka story,MEMORY,medium
+13637344,none,none,none,First Unit 69 Wolves book,MEMORY,medium
+23497854,9917879,The Unwanteds,Prequel,Unwanteds series order,BOTH,high
+23497854,13406329,Island of Silence,Prequel,Unwanteds series order,BOTH,high
+23497854,EXTERNAL,Island of Fire; Island of Legends; Island of Shipwrecks / Lisa McMann,Prequel,Unwanteds #3-5,MEMORY,high
+590324,590327,The Shamer's Daughter,Prequel,Shamer Chronicles order,BOTH,high
+590324,590323,The Shamer's Signet,Prequel,Shamer Chronicles order,BOTH,high
+18657838,15840662,The Gypsy King,Prequel,Gypsy King trilogy order,BOTH,high
+18657838,17881333,A Fool's Errand,Prequel,Gypsy King trilogy order,BOTH,high
+9347801,7114825,Cold Magic,Prequel,Cat and Bee story continues,BOTH,high
+10788306,EXTERNAL,"Legacy, Books 1-2 (titles not recalled with certainty) / N.J. Walters",Prequel,Legacy Found is Legacy Book 3,TEXT,medium
+860009,981870,Skavenslayer,Prequel,Gotrek & Felix order,MEMORY,high
+860009,1232148,Beastslayer,Prequel,Gotrek & Felix order,MEMORY,high
+860009,1231589,Vampireslayer,Prequel,Gotrek & Felix order,MEMORY,high
+860009,EXTERNAL,Trollslayer; Daemonslayer; Dragonslayer / William King,Prequel,"Gotrek & Felix #1, #3, #4",MEMORY,high
+279571,EXTERNAL,"The Minotaur Wars (Night of Blood, Tides of Blood, Empire of Blood) / Richard A. Knaak",Prequel,Preceding Dragonlance trilogy featuring Golgren and the minotaur empire,MEMORY,medium
+21911039,20871340,The Outlaw's Dirty Dancer,Prequel,Grizzly MC earlier book,MEMORY,medium
+21911039,21857390,The Outlaw Stakes His Claim,Prequel,Grizzly MC earlier book,MEMORY,medium
+21911039,EXTERNAL,Brothers of Menace MC series (titles not listed) / Jenika Snow,Prequel,"Text references Malice of The Brothers of Menace MC, an earlier linked series",BOTH,low
+139418,none,none,none,Standalone,MEMORY,medium
+21848242,16097723,Oxford Blood,Prequel,"Oxford Blood series (first, second, third year)",BOTH,high
+21848242,17522801,Screaming Spires,Prequel,"Oxford Blood series (first, second, third year)",BOTH,high
+12436013,none,none,none,Standalone,MEMORY,medium
+17154897,16054068,"Her Billionaire, Her Wolf: His Every Desire",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+17154897,16054086,"Her Billionaire, Her Wolf: Lust and Lies",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+17154897,16134495,"Her Billionaire, Her Wolf: Blood Will Tell",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+6018598,2689742,Call of the Highland Moon,Prequel,MacInnes Werewolves order,BOTH,high
+6018598,3171884,Dark Highland Fire,Prequel,MacInnes Werewolves order,BOTH,high
+6590497,none,none,none,Everafter #1,MEMORY,high
+17450349,10391859,Soldier Mine,Prequel,Prince Claimed is book two; Kreslan from Soldier Mine,BOTH,high
+13206828,11235712,Cinder,Prequel,Lunar Chronicles #1,BOTH,high
+13206828,EXTERNAL,Scarlet / Marissa Meyer,Prequel,Lunar Chronicles #2,BOTH,high
+13206828,EXTERNAL,Fairest / Marissa Meyer,Prequel,"Levana backstory, earlier in story order",MEMORY,medium
+17370248,13637344,Blood Moon,Prequel,Wolves of Unit 69 series order,BOTH,medium
+16152965,none,none,none,Variants #1,MEMORY,medium
+24808746,20361650,The Bloodline War,Prequel,Varcolac/Parthen family; Bloodline War is #1,BOTH,high
+18138189,13569581,Blood Song,Prequel,Raven's Shadow trilogy order,BOTH,high
+17155245,8857125,Loose Ends,Prequel,Mary O'Reilly #1,MEMORY,high
+17155245,12701670,Darkness Exposed,Prequel,Earlier Mary O'Reilly book,MEMORY,medium
+17155245,EXTERNAL,"Mary O'Reilly books 2-4 and 6-8 (Good Tidings, Never Forgotten, Final Call, Natural Reaction, Secret Hollows, Broken Promises) / Terri Reid",Prequel,Earlier Mary O'Reilly books,MEMORY,low
+20526889,none,none,none,Flee #1,MEMORY,medium
+25938482,none,none,none,Standalone,MEMORY,medium
+20698563,20526889,Flee,Prequel,Aurora and Gavyn story continues,BOTH,high
+26210840,none,none,none,No confirmed earlier book,MEMORY,low
+18586938,6257500,Three Days to Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+18586938,7114946,As Lie the Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+18586938,12272735,Wrong Side of Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+52357,none,none,none,Standalone epic poem,MEMORY,medium
+13406329,9917879,The Unwanteds,Prequel,Unwanteds series order,BOTH,high
+18405221,13569581,Blood Song,Prequel,Raven's Shadow trilogy order,BOTH,high
+18405221,18138189,Tower Lord,Prequel,Raven's Shadow trilogy order,BOTH,high
+17881333,15840662,The Gypsy King,Prequel,Gypsy King trilogy order,BOTH,high
+24832496,none,none,none,Standalone story,MEMORY,low
+147843,none,none,none,Green Rider #1,MEMORY,high
+60154,30036,Elric of Melniboné,Prequel,Elric saga order,MEMORY,high
+60154,594574,The Fortress of the Pearl,Prequel,"Fortress of the Pearl is #2 in internal chronology, Sailor #3",MEMORY,medium
+17285883,3475268,"White Witch, Black Curse",Prequel,Hollows #7,MEMORY,high
+17285883,8138071,Pale Demon,Prequel,Hollows #9,MEMORY,high
+17285883,EXTERNAL,"The Hollows #1-6 (Dead Witch Walking; The Good, the Bad, and the Undead; Every Which Way But Dead; A Fistful of Charms; For a Few Demons More; The Outlaw Demon Wails) / Kim Harrison",Prequel,Earlier Hollows books,MEMORY,high
+17285883,EXTERNAL,Black Magic Sanction; A Perfect Blood / Kim Harrison,Prequel,Hollows #8 and #10,MEMORY,high
+17285883,13241659,Ever After,Prequel,"Undead Pool says Rachel saved the ever after from shrinking (plot of Ever After, #11)",BOTH,high
+17707612,none,none,none,Golden City #1,MEMORY,high
+14498,none,none,none,Graphic adaptation of standalone novel,MEMORY,medium
+21963509,none,none,none,Moon Shifter #1 (Morgan meets Greyson),BOTH,high
+29509638,23515866,Angel in Training,Prequel,Angel series order,BOTH,high
+29509638,26088931,Angel Eclipsed,Prequel,Angel series order,BOTH,high
+17737027,11193959,Forbidden,Prequel,World of the Nightwalkers #1 precedes #2; Forsaken follows Jackson becoming a Bodywalker,BOTH,high
+17737027,EXTERNAL,"Nightwalkers series (Jacob, Gideon, Elijah, Damien, Noah, Adam, Hunting Julian) / Jacquelyn Frank",Prequel,Forbidden is described as a spin-off of the earlier Nightwalkers series,BOTH,medium
+10836471,none,none,none,Standalone,MEMORY,medium
+7022166,none,none,none,Poison Diaries #1,MEMORY,high
+28075868,13522957,Feral Sins,Prequel,Phoenix Pack #1,MEMORY,high
+28075868,18476113,Carnal Secrets,Prequel,Phoenix Pack #3,MEMORY,high
+28075868,EXTERNAL,Wicked Cravings; Shadow of the Moon / Suzanne Wright,Prequel,Phoenix Pack #2 and #4,MEMORY,medium
+28075868,21901021,Dark Instincts,Prequel,Phoenix Pack #5 precedes #6,MEMORY,medium
+1232148,981870,Skavenslayer,Prequel,Gotrek & Felix order,MEMORY,high
+1232148,EXTERNAL,Trollslayer; Daemonslayer; Dragonslayer / William King,Prequel,"Gotrek & Felix #1, #3, #4",MEMORY,high
+33289901,603397,Damsel Under Stress,Prequel,Enchanted Inc. order,MEMORY,high
+33289901,15703505,Much Ado About Magic,Prequel,Enchanted Inc. order,MEMORY,high
+33289901,17562510,Kiss and Spell,Prequel,Enchanted Inc. order,MEMORY,high
+33289901,EXTERNAL,"Enchanted, Inc.; Once Upon Stilettos / Shanna Swendson",Prequel,Enchanted Inc. #1-2,MEMORY,high
+33289901,EXTERNAL,Don't Hex with Texas / Shanna Swendson,Prequel,Enchanted Inc. #4,MEMORY,high
+33289901,EXTERNAL,No Quest for the Wicked / Shanna Swendson,Prequel,Enchanted Inc. #6,MEMORY,high
+26082039,25593570,Soulmate,Prequel,Paige is Rachel and Rider's friend; follows Soulmate,BOTH,high
+16457697,16191898,Ancient,Prequel,Ancient: Ceri plans artificial ley line; Dragonfall: building it,BOTH,medium
+788331,none,none,none,Standalone,MEMORY,medium
+7114825,none,none,none,Spiritwalker #1,MEMORY,high
+3475268,EXTERNAL,"The Hollows #1-6 (Dead Witch Walking; The Good, the Bad, and the Undead; Every Which Way But Dead; A Fistful of Charms; For a Few Demons More; The Outlaw Demon Wails) / Kim Harrison",Prequel,"White Witch, Black Curse is Hollows #7",MEMORY,high
+293975,3231300,Enchantress,Prequel,Night World #3,MEMORY,high
+293975,293973,Dark Angel,Prequel,Night World #4,MEMORY,high
+293975,EXTERNAL,Secret Vampire; Daughters of Darkness / L.J. Smith,Prequel,Night World #1-2,MEMORY,high
+293975,EXTERNAL,The Chosen; Soulmate; Huntress / L.J. Smith,Prequel,Night World #5-7,MEMORY,high
+2550219,393146,The Naming,Prequel,Books of Pellinor order,MEMORY,high
+2550219,393145,The Riddle,Prequel,Books of Pellinor order,MEMORY,high
+2550219,393147,The Crow,Prequel,Books of Pellinor order,MEMORY,high
+2550219,EXTERNAL,The Bone Queen / Alison Croggon,Prequel,Pellinor prequel set long before The Naming,MEMORY,medium
+17370750,none,none,none,Elementris #1,BOTH,high
+17830365,none,none,none,Appears to be the first in the shifter series,MEMORY,low
+15703505,603397,Damsel Under Stress,Prequel,Enchanted Inc. order,MEMORY,high
+15703505,EXTERNAL,"Enchanted, Inc.; Once Upon Stilettos / Shanna Swendson",Prequel,Enchanted Inc. #1-2,MEMORY,high
+15703505,EXTERNAL,Don't Hex with Texas / Shanna Swendson,Prequel,Enchanted Inc. #4,MEMORY,high
+19565937,10391859,Soldier Mine,Prequel,Saint Returns is book six,BOTH,high
+19565937,17450349,Prince Claimed,Prequel,Saint Returns is book six,BOTH,high
+19565937,18363363,Bonded Broken,Prequel,Earlier Thresl book,MEMORY,medium
+19565937,EXTERNAL,Thresl Chronicles books 4-5 (titles not recalled) / Amber Kell,Prequel,Text says book six,TEXT,low
+17562510,603397,Damsel Under Stress,Prequel,Enchanted Inc. order,MEMORY,high
+17562510,15703505,Much Ado About Magic,Prequel,Enchanted Inc. order,MEMORY,high
+17562510,EXTERNAL,"Enchanted, Inc.; Once Upon Stilettos / Shanna Swendson",Prequel,Enchanted Inc. #1-2,MEMORY,high
+17562510,EXTERNAL,Don't Hex with Texas / Shanna Swendson,Prequel,Enchanted Inc. #4,MEMORY,high
+17562510,EXTERNAL,No Quest for the Wicked / Shanna Swendson,Prequel,Enchanted Inc. #6,MEMORY,high
+30330808,26210840,Teagan of Tomorrow,Prequel,"Asher, Ariana and Teagan story continues",BOTH,medium
+17571248,16074843,Of Giants and Ice,Prequel,Ever After School order,BOTH,high
+17571248,16074851,Of Witches and Wind,Prequel,Ever After School order,BOTH,high
+17571248,18764360,Of Sorcery and Snow,Prequel,Ever After School order,BOTH,high
+591780,2132254,The Maker of Universes,Prequel,World of Tiers #1,MEMORY,high
+591780,591766,The Gates of Creation,Prequel,World of Tiers #2,MEMORY,high
+591780,EXTERNAL,A Private Cosmos; Behind the Walls of Terra / Philip Jose Farmer,Prequel,World of Tiers #3-4,MEMORY,high
+18851084,7022166,The Poison Diaries,Prequel,"Poison Diaries trilogy order (Jessamine, Weed)",BOTH,high
+18851084,9715411,Nightshade,Prequel,"Poison Diaries trilogy order (Jessamine, Weed)",BOTH,high
+603397,EXTERNAL,"Enchanted, Inc.; Once Upon Stilettos / Shanna Swendson",Prequel,Enchanted Inc. #1-2,MEMORY,high
+7075298,none,none,none,Standalone,MEMORY,medium
+18302490,13515176,Flicker,Prequel,Lee and Nasser (now boyfriend) after Flicker,BOTH,high
+9715411,7022166,The Poison Diaries,Prequel,"Poison Diaries trilogy order (Jessamine, Weed)",BOTH,high
+13522957,none,none,none,Phoenix Pack #1,MEMORY,high
+18593367,17830365,Aidan,Prequel,Same shifter series; earlier book,MEMORY,medium
+18593367,18334142,Liam,Prequel,Same shifter series; earlier book,MEMORY,medium
+9917879,none,none,none,Unwanteds #1,MEMORY,high
+6383537,EXTERNAL,In the Blood / Adrian Phoenix,Prequel,Maker's Song #2,MEMORY,high
+6383537,6149237,A Rush of Wings,Prequel,Maker's Song #1,MEMORY,high
+7989160,none,none,none,Standalone,MEMORY,medium
+15734163,none,none,none,First Mitch and Eden book,BOTH,medium
+20958632,none,none,none,Standalone,MEMORY,medium
+30310490,17834401,Moonlight,Prequel,Wolf Moon: Luke is the last Pack member without a mate - follows the other Pack books,BOTH,medium
+30310490,26182765,Harvest Moon,Prequel,Wolf Moon: Luke is the last Pack member without a mate - follows the other Pack books,BOTH,medium
+30310490,26161186,Blue Moon,Prequel,Wolf Moon: Luke is the last Pack member without a mate - follows the other Pack books,BOTH,medium
+16191898,none,none,none,No confirmed earlier book,MEMORY,low
+30025336,none,none,none,Standalone,MEMORY,medium
+9047566,7326784,"Black Bird, Vol. 05",Prequel,Vol. 5 precedes Vol. 7,TEXT,high
+9047566,EXTERNAL,"Black Bird, Vol. 1-4, 6 / Kanoko Sakurakouji",Prequel,Earlier volumes,MEMORY,high
+22840398,none,none,none,Standalone,MEMORY,medium
+22664605,21950654,Intoxicated by the King Cobra,Prequel,Venom series order,MEMORY,medium
+26088931,23515866,Angel in Training,Prequel,Angel series order,BOTH,high
+16134495,16054068,"Her Billionaire, Her Wolf: His Every Desire",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+16134495,16054086,"Her Billionaire, Her Wolf: Lust and Lies",Prequel,"Her Billionaire, Her Wolf serial order (Blood Will Tell is Part 3)",BOTH,medium
+23403887,21963509,Silver Wolf Clan,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+4597296,EXTERNAL,Earlier Kimo & Lopaka story where they meet (title not recalled) / A.J. Llewellyn,Prequel,Text shows they are already married; first title uncertain,BOTH,low
+13087244,none,none,none,First Rin & Merin book,MEMORY,medium
+21519633,18173687,My Wolf King,Prequel,Wolf Town Guardians earlier book,MEMORY,medium
+21519633,18392983,My Wolf Protector,Prequel,Wolf Town Guardians Book Two,MEMORY,medium
+35382639,16152965,Revival,Prequel,Alexandra Parker's story continues,BOTH,medium
+25593570,none,none,none,Soul Savers #1,MEMORY,high
+8540220,8204809,Kissing Steel,Prequel,Cyborg Seduction #2 precedes Book 3,BOTH,high
+8540220,EXTERNAL,Burning Up Flint / Laurann Dohner,Prequel,Cyborg Seduction #1,MEMORY,high
+17232332,none,none,none,Dark Light #1,MEMORY,high
+31116514,27879957,The Artist's Masquerade,Prequel,Champions of Tournai #1,MEMORY,medium
+7944996,6590497,everafter,Prequel,nevermore is the sequel to everafter,TEXT,high
+21376224,18308848,All the Worlds of Men,Prequel,Worlds Unending references All the Worlds of Men and the Light Travelers,BOTH,high
+21376224,17155798,A Prince of Earth,Prequel,Timothy introduced in Prince of Earth,BOTH,high
+21376224,12399654,In the Window Room,Prequel,Histories of Earth #1,MEMORY,medium
+26161186,17834401,Moonlight,Prequel,Moon series #1,MEMORY,medium
+9542292,EXTERNAL,Change of Heart / Mary Calmes,Prequel,The Change #1,MEMORY,high
+14287483,13087244,King's Conquest,Prequel,Rin & Merin series order,BOTH,high
+594574,30036,Elric of Melniboné,Prequel,"Fortress of the Pearl is set early in Elric career, after Elric of Melnibone",BOTH,high
+22471440,21956194,We Are Not Alone,Prequel,Continues Jay and Mandi story,BOTH,high
+58087,none,none,none,Standalone,MEMORY,medium
+18135043,14288739,Twilight Hunter,Prequel,Execution Underground order,MEMORY,medium
+8204809,EXTERNAL,Burning Up Flint / Laurann Dohner,Prequel,Cyborg Seduction #1,MEMORY,high
+13125604,none,none,none,Book I of the trilogy,TEXT,high
+2080863,7163877,White Tiger,Prequel,Dark Heavens #1,MEMORY,high
+7850051,385488,The Sleeping God,Prequel,Dhulyn and Parno #1,BOTH,high
+7850051,EXTERNAL,The Soldier King; The Storm Witch / Violette Malan,Prequel,Dhulyn and Parno #2-3,MEMORY,high
+25223832,15700479,First Frost,Prequel,Bianca Frost returns to Everafter,BOTH,high
+12570845,none,none,none,Alexa Montgomery Saga #1,BOTH,high
+9531102,8085774,Chameleon Wolf,Prequel,Delta Pack/Delta wolves series; Blood Lust later,BOTH,medium
+9531102,8153846,Mating Games,Prequel,Delta Pack/Delta wolves series; Blood Lust later,BOTH,medium
+11250053,none,none,none,Standalone,MEMORY,medium
+147844,147843,Green Rider,Prequel,Green Rider series order,BOTH,high
+6660543,none,none,none,No known earlier book,MEMORY,low
+6257500,none,none,none,Dreg City #1,MEMORY,high
+14089,14091,"Prétear, Vol. 3",Prequel,Vol. 3 precedes final Vol. 4,TEXT,high
+14089,EXTERNAL,"Pretear, Vol. 1-2 / Junichi Sato; Kaori Naruse",Prequel,Earlier volumes,MEMORY,high
+28818313,none,none,none,Standalone,MEMORY,medium
+18249280,147843,Green Rider,Prequel,Green Rider series order,BOTH,high
+18249280,147844,First Rider's Call,Prequel,Green Rider series order,BOTH,high
+18249280,10552245,Blackveil,Prequel,Green Rider series order,BOTH,high
+18249280,EXTERNAL,The High King's Tomb / Kristen Britain,Prequel,Green Rider #3,MEMORY,high
+14091,EXTERNAL,"Pretear, Vol. 1-2 / Junichi Sato; Kaori Naruse",Prequel,Earlier volumes,MEMORY,high
+293973,3231300,Enchantress,Prequel,Night World #3 precedes #4 Dark Angel,MEMORY,high
+293973,EXTERNAL,Secret Vampire; Daughters of Darkness / L.J. Smith,Prequel,Night World #1-2,MEMORY,high
+9642278,7823600,Personal Demons,Prequel,Frannie and Luc story continues,BOTH,high
+6467858,279571,Black Talon,Prequel,"Ogre Titans trilogy order (Golgren, Fire Rose)",BOTH,high
+6467858,3172934,The Fire Rose,Prequel,"Ogre Titans trilogy order (Golgren, Fire Rose)",BOTH,high
+6467858,EXTERNAL,"The Minotaur Wars (Night of Blood, Tides of Blood, Empire of Blood) / Richard A. Knaak",Prequel,Preceding Dragonlance trilogy featuring Golgren and the minotaur empire,MEMORY,medium
+9047567,7326784,"Black Bird, Vol. 05",Prequel,Vol. 5,TEXT,high
+9047567,9047566,"Black Bird, Vol. 07",Prequel,Vol. 7,TEXT,high
+9047567,EXTERNAL,"Black Bird, Vol. 1-4, 6 / Kanoko Sakurakouji",Prequel,Earlier volumes,MEMORY,high
+93436,none,none,none,Standalone,MEMORY,medium
+23245337,none,none,none,First book,MEMORY,medium
+7163877,none,none,none,Dark Heavens #1,MEMORY,high
+10120780,2722413,Evernight,Prequel,Evernight #1,BOTH,high
+10120780,6619499,Afterlife,Prequel,Evernight #4 precedes spin-off Balthazar,MEMORY,high
+10120780,EXTERNAL,Stargazer; Hourglass / Claudia Gray,Prequel,Evernight #2-3,MEMORY,high
+16283688,none,none,none,No known earlier book,MEMORY,low
+24815785,none,none,none,Standalone story,MEMORY,low
+1231589,981870,Skavenslayer,Prequel,Gotrek & Felix order,MEMORY,high
+1231589,1232148,Beastslayer,Prequel,Gotrek & Felix order,MEMORY,high
+1231589,EXTERNAL,Trollslayer; Daemonslayer; Dragonslayer / William King,Prequel,"Gotrek & Felix #1, #3, #4",MEMORY,high
+15268257,11276935,Thief's Covenant,Prequel,Widdershins #1,MEMORY,high
+15268257,13242304,False Covenant,Prequel,Widdershins #2,MEMORY,high
+15268257,EXTERNAL,Lost Covenant / Ari Marmell,Prequel,Widdershins #3,MEMORY,high
+20871340,none,none,none,Grizzly MC #1,MEMORY,medium
+16074843,none,none,none,Ever After School #1,MEMORY,high
+8789318,2820533,Deadly Little Secret,Prequel,Touch series order (Camelia/Ben),BOTH,high
+8789318,6223474,Deadly Little Lies,Prequel,Touch series order (Camelia/Ben),BOTH,high
+8789318,EXTERNAL,Deadly Little Games / Laurie Faria Stolarz,Prequel,Touch #3,MEMORY,high
+18476113,13522957,Feral Sins,Prequel,Phoenix Pack #1 precedes the third book,BOTH,high
+18476113,EXTERNAL,Wicked Cravings / Suzanne Wright,Prequel,Phoenix Pack #2,BOTH,high
+25734207,none,none,none,Standalone,MEMORY,medium
+15700479,none,none,none,Frost #1,MEMORY,high
+13423876,none,none,none,Appears to be first in the series,MEMORY,low
+27879957,none,none,none,Champions of Tournai #1,MEMORY,medium
+15833902,10788306,Legacy Found,Prequel,Legacy series (Keepers); later book,MEMORY,medium
+15833902,12906224,Quinn's Quest,Prequel,Legacy series later book,MEMORY,medium
+15833902,EXTERNAL,"Legacy, Books 1-2 (titles not recalled with certainty) / N.J. Walters",Prequel,Earlier Legacy books,MEMORY,low
+3908591,none,none,none,First Dragons of Wayward Crescent story,MEMORY,low
+17610619,13327471,Her Own Devices,Prequel,Magnificent Devices order,BOTH,high
+17610619,16126082,Brilliant Devices,Prequel,Magnificent Devices order,BOTH,high
+17610619,17458339,A Lady of Resources,Prequel,Magnificent Devices order,BOTH,high
+17610619,EXTERNAL,Lady of Devices; Magnificent Devices / Shelley Adina,Prequel,Magnificent Devices #1 and #3,MEMORY,high
+13302295,17302136,Jaunten,Prequel,Advent Mage Cycle order,MEMORY,high
+498483,828440,Her Majesty's Wizard,Prequel,Matt now Lord High Wizard of Alisande,BOTH,high
+828440,none,none,none,Wizard in Rhyme #1,MEMORY,high
+3171884,2689742,Call of the Highland Moon,Prequel,MacInnes Werewolves order,BOTH,high
+16126082,13327471,Her Own Devices,Prequel,Magnificent Devices order,BOTH,high
+16126082,EXTERNAL,Lady of Devices; Magnificent Devices / Shelley Adina,Prequel,Magnificent Devices #1 and #3,MEMORY,high
+17611514,17232332,Dark Light,Prequel,Dark Light #1,MEMORY,high
+17611514,17154753,The Dark Prince,Prequel,Dark Light #2 precedes #3,MEMORY,high
+3172934,279571,Black Talon,Prequel,"Ogre Titans trilogy order (Golgren, Fire Rose)",BOTH,high
+3172934,EXTERNAL,"The Minotaur Wars (Night of Blood, Tides of Blood, Empire of Blood) / Richard A. Knaak",Prequel,Preceding Dragonlance trilogy featuring Golgren and the minotaur empire,MEMORY,medium
+18693704,17707612,The Golden City,Prequel,Oriana banished from the Golden City,BOTH,high
+21857390,20871340,The Outlaw's Dirty Dancer,Prequel,Grizzly MC earlier book,MEMORY,medium
+591766,2132254,The Maker of Universes,Prequel,World of Tiers #1 (Robert Wolff),BOTH,high
+590323,590327,The Shamer's Daughter,Prequel,Shamer Chronicles order,BOTH,high
+30295305,EXTERNAL,The Mortal Instruments 1-6 (City of Bones ... City of Heavenly Fire) / Cassandra Clare,Prequel,Earlier Shadowhunter books in story order,MEMORY,high
+30295305,EXTERNAL,"The Infernal Devices (Clockwork Angel, Clockwork Prince, Clockwork Princess) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier in story order",MEMORY,high
+30295305,EXTERNAL,"The Last Hours (Chain of Gold, Chain of Iron, Chain of Thorns) / Cassandra Clare",Prequel,"Shadowhunter universe, set earlier (1903) in story order",MEMORY,medium
+30295305,EXTERNAL,The Bane Chronicles / Cassandra Clare et al.,Prequel,Magnus Bane stories mostly set earlier,MEMORY,medium
+30295305,30295312,The Red Scrolls of Magic,Prequel,Eldest Curses #1,MEMORY,high
+30295305,34605974,The Lost Book of the White,Prequel,Eldest Curses #2 precedes #3,MEMORY,high
+28176867,11992012,The Prophecy of Shadows,Prequel,Head of Medusa is the third Elementals book; Prophecy of Shadows is first,BOTH,high
+28176867,EXTERNAL,Elementals book 2 (title not recalled with certainty) / Michelle Madow,Prequel,Text says Head of Medusa is third book,TEXT,low
+28765598,none,none,none,Standalone,MEMORY,medium
+30532463,none,none,none,First book,MEMORY,medium
+23515866,none,none,none,Angel series #1,BOTH,high
+18764360,16074843,Of Giants and Ice,Prequel,Ever After School order,BOTH,high
+18764360,16074851,Of Witches and Wind,Prequel,Ever After School order,BOTH,high
+18459755,EXTERNAL,Shadow Sight; Blood and Mistletoe; Ghost Light / E.J. Stevens,Prequel,Earlier Ivy Granger books,MEMORY,medium
+18459755,17190893,Burning Bright,Prequel,Ivy Granger: Burning Bright precedes Birthright,MEMORY,medium
+17362565,15734163,Hyde,Prequel,Strange Case is the final chapter of Mitch and Eden's story,BOTH,high
+18716400,17302136,Jaunten,Prequel,Advent Mage Cycle order,MEMORY,high
+18716400,13302295,Magus,Prequel,Advent Mage Cycle order,MEMORY,high
+18716400,15871810,Balancer,Prequel,Advent Mage Cycle order,MEMORY,high
+18716400,EXTERNAL,Advent / Honor Raconteur,Prequel,Advent Mage Cycle #4,MEMORY,medium
+428108,EXTERNAL,If Angels Burn / Lynn Viehl,Prequel,Darkyn #1,MEMORY,high
+10345708,2820533,Deadly Little Secret,Prequel,Touch series order (Camelia/Ben),BOTH,high
+10345708,6223474,Deadly Little Lies,Prequel,Touch series order (Camelia/Ben),BOTH,high
+10345708,8789318,Deadly Little Voices,Prequel,Touch series order (Camelia/Ben),BOTH,high
+10345708,EXTERNAL,Deadly Little Games / Laurie Faria Stolarz,Prequel,Touch #3,MEMORY,high
+24010614,18660656,The Way Into Chaos,Prequel,The Great Way #1,BOTH,high
+24010614,EXTERNAL,The Way Into Magic / Harry Connolly,Prequel,The Great Way #2,MEMORY,high
+13531832,none,none,none,Story collection,MEMORY,medium
+13327471,EXTERNAL,Lady of Devices / Shelley Adina,Prequel,Magnificent Devices #1,MEMORY,high
+25182833,13087244,King's Conquest,Prequel,Rin & Merin series order,BOTH,high
+25182833,14287483,Owner of My Heart,Prequel,Rin & Merin series order,BOTH,high
+19545670,13423876,Amy's Story,Prequel,"Same series, earlier book",MEMORY,medium
+19545670,17737595,Zenya's Story,Prequel,Both set before the beastkind war; Dmitri follows,BOTH,medium
+5037673,none,none,none,First book of A Memory of Flames,MEMORY,medium
+6453535,EXTERNAL,Marked by Passion / Kate Perry,Prequel,Guardians of Destiny #1,MEMORY,medium
+13125606,13125604,Gay Gene Rising,Prequel,Book I precedes Book III,TEXT,high
+13125606,EXTERNAL,Disciples of Goedric Book II (title not recalled) / Jeffrey Jude,Prequel,Text says Book III,TEXT,low
+17190893,EXTERNAL,Shadow Sight; Blood and Mistletoe; Ghost Light / E.J. Stevens,Prequel,Earlier Ivy Granger books,MEMORY,medium
+17834401,none,none,none,Moon series #1,MEMORY,medium
+16283418,16008403,Awakening the Fire,Prequel,Awakening the Fire is the Guardian Witch prequel novella,MEMORY,medium
+17737595,13423876,Amy's Story,Prequel,"Same vampire/beastkind series, earlier book",MEMORY,medium
+23738206,21963509,Silver Wolf Clan,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+23738206,23403887,Black Wolf's Revenge,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+23738206,23403608,Brand of the Pack,Prequel,Moon Shifter series order (Morgan & Greyson),BOTH,medium
+13569581,none,none,none,Raven's Shadow #1,MEMORY,high
+21950654,none,none,none,Opens the Venom series (sets up the world after toxins dropped),BOTH,medium
+17302136,none,none,none,Advent Mage Cycle #1,BOTH,high
+17458339,13327471,Her Own Devices,Prequel,Magnificent Devices order,BOTH,high
+17458339,16126082,Brilliant Devices,Prequel,Magnificent Devices order,BOTH,high
+17458339,EXTERNAL,Lady of Devices; Magnificent Devices / Shelley Adina,Prequel,Magnificent Devices #1 and #3,MEMORY,high
+7114946,6257500,Three Days to Dead,Prequel,Dreg City order (Evy Stone),BOTH,high
+23389945,13637344,Blood Moon,Prequel,Wolves of Unit 69 series order,BOTH,medium
+23389945,17370248,Bride's Moon,Prequel,Wolves of Unit 69 series order,BOTH,medium
+9917957,none,none,none,Standalone,MEMORY,medium
+17522801,16097723,Oxford Blood,Prequel,"Oxford Blood series (first, second, third year)",BOTH,high
+393147,393146,The Naming,Prequel,Books of Pellinor order,MEMORY,high
+393147,393145,The Riddle,Prequel,Books of Pellinor order,MEMORY,high
+393147,EXTERNAL,The Bone Queen / Alison Croggon,Prequel,Pellinor prequel set long before The Naming,MEMORY,medium
+30036,none,none,none,First Elric book in story order,MEMORY,high
+5133932,3908591,Gruffen,Prequel,Dragons of Wayward Crescent: Gruffen precedes Gauge,MEMORY,medium
+20361650,none,none,none,The Community #1,MEMORY,high
